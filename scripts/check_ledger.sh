@@ -157,6 +157,6 @@ if (( failures == 0 )); then
     echo "RESULT: ALL CHECKS PASSED!"
     exit 0
 else
-    echo "RESULT: $failures CHECK(S) FAILED!"
+  echo "RESULT: $failures CHECK(S) FAILED!" >&2
     exit 1
 fi
